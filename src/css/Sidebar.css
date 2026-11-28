@@ -1,0 +1,93 @@
+.SideBar {
+  width: 250px;
+  min-height: 100vh;
+  background: #20243a;
+  color: white;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.logo h2 {
+  font-size: 25px;
+  margin-bottom: 55px;
+}
+
+.logo span {
+  color: #8b7cf6;
+}
+
+.SideBar-menu {
+  color: #9296a9;
+  font-size: 12px;
+  margin-bottom: 18px;
+  letter-spacing: 1px;
+}
+
+.navLink {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: #c3c5d1;
+  padding: 14px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+
+.navLink:hover,
+.navLink.active {
+  background: #383b56;
+  color: white;
+}
+
+.navLink span {
+  font-size: 20px;
+}
+.navLink svg {
+  flex-shrink: 0;
+}
+
+
+.SideBar-bottom {
+  margin-top: auto;
+  color: #c3c5d1;
+  line-height: 1.8;
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .SideBar {
+    width: 180px;
+    padding: 25px 12px;
+  }
+}
+
+@media (max-width: 550px) {
+  .SideBar {
+    width: 75px;
+    padding: 25px 8px;
+  }
+
+  .logo h2 {
+    font-size: 13px;
+    margin-bottom: 40px;
+  }
+
+  .SideBar-menu,
+  .SideBar-bottom,
+  .navLink {
+    font-size: 0;
+  }
+
+  .navLink {
+    justify-content: center;
+    padding: 14px 5px;
+  }
+
+  .navLink span {
+    font-size: 21px;
+  }
+}

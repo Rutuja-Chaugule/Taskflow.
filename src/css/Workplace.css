@@ -1,0 +1,47 @@
+
+.workplace {
+  width: 100%;
+}
+
+.workplace-header {
+  margin-bottom: 28px;
+}
+
+.workplace-header h1 {
+  color: #25213d;
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.workplace-header p {
+  color: #777;
+  font-size: 14px;
+}
+
+.task-list {
+  margin-top: 28px;
+}
+
+.task-list h2 {
+  color: #25213d;
+  font-size: 20px;
+  margin-bottom: 18px;
+}
+
+.empty-tasks {
+  text-align: center;
+  background: #fff;
+  border: 1px dashed #dcdce5;
+  border-radius: 12px;
+  padding: 40px 20px;
+}
+
+.empty-tasks h3 {
+  color: #444;
+  margin-bottom: 8px;
+}
+
+.empty-tasks p {
+  color: #888;
+  font-size: 14px;
+}

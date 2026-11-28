@@ -1,0 +1,30 @@
+
+.task-filter {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.task-filter button {
+  padding: 10px 20px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #555;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.task-filter button:hover {
+  border-color: #7864e8;
+  color: #7864e8;
+}
+
+.task-filter button.active {
+  background: #7864e8;
+  color: #ffffff;
+  border-color: #7864e8;
+}

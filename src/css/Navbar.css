@@ -1,0 +1,37 @@
+.navbar{
+    padding: 10px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #312e2e;
+}
+.navbar h2{
+    color: rgb(193, 189, 189);
+    font-size: 16px;
+}
+
+.nav-profile{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 10px;
+}
+
+.profile-details h2{
+    font-size: 12px;
+    color: rgb(193, 189, 189);
+}
+
+.avatar{
+    padding: 5px 5px;
+    width: 30px;
+    border: 2px solid rgb(245, 241, 238);
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: peru;
+}
+
+

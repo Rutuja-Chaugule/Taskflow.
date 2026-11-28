@@ -1,0 +1,299 @@
+
+/* Dashboard */
+
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* Welcome section */
+
+.welcome-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.welcome-section h1 {
+  font-size: 27px;
+  margin-bottom: 8px;
+}
+
+.welcome-section p {
+  color: #888b9b;
+  font-size: 14px;
+}
+
+.welcome-date {
+  color: #777b8e;
+  background: white;
+  border: 1px solid #e9eaf0;
+  padding: 12px 16px;
+  border-radius: 9px;
+  font-size: 13px;
+}
+
+/* Statistics */
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.stat-card {
+  background: white;
+  border: 1px solid #e9eaf0;
+  border-radius: 12px;
+  padding: 22px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.stat-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stat-icon.purple {
+  background: #eeeaff;
+  color: #7864e8;
+}
+
+.stat-icon.green {
+  background: #e5f8ee;
+  color: #26a269;
+}
+
+.stat-icon.orange {
+  background: #fff1e5;
+  color: #e58a35;
+}
+
+.stat-info p {
+  font-size: 13px;
+  color: #888b9b;
+  margin-bottom: 7px;
+}
+
+.stat-info h2 {
+  font-size: 25px;
+}
+
+/* Progress */
+
+.progress-card {
+  background: white;
+  padding: 24px;
+  border: 1px solid #e9eaf0;
+  border-radius: 12px;
+}
+
+.progress-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.progress-header h3,
+.section-heading h3 {
+  font-size: 17px;
+  margin-bottom: 6px;
+}
+
+.progress-header p,
+.section-heading p {
+  color: #888b9b;
+  font-size: 13px;
+}
+
+.progress-header h2 {
+  color: #7864e8;
+}
+
+.progress-track {
+  width: 100%;
+  height: 9px;
+  background: #eeeef4;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #7864e8;
+  border-radius: 20px;
+  transition: width 0.4s ease;
+}
+
+.progress-caption {
+  font-size: 12px;
+  margin-top: 12px;
+  color: #888b9b;
+}
+
+/* Task overview */
+
+.task-overview,
+.quick-access {
+  background: white;
+  padding: 24px;
+  border: 1px solid #e9eaf0;
+  border-radius: 12px;
+}
+
+.section-heading {
+  margin-bottom: 22px;
+}
+
+.task-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 17px 0;
+  border-top: 1px solid #eeeef4;
+}
+
+.task-icon {
+  color: #7864e8;
+}
+
+.task-details {
+  flex: 1;
+}
+
+.task-details h4 {
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.task-details p {
+  font-size: 12px;
+  color: #888b9b;
+}
+
+.task-meta {
+  display: flex;
+  align-items: flex-end;
+  gap: 9px;
+  flex-direction: column;
+}
+
+.task-meta small {
+  color: #888b9b;
+  font-size: 11px;
+}
+
+.priority {
+  font-size: 10px;
+  padding: 5px 9px;
+  border-radius: 20px;
+}
+
+.priority.high {
+  color: #d94c4c;
+  background: #ffebeb;
+}
+
+.priority.medium {
+  color: #c17b21;
+  background: #fff3df;
+}
+
+.priority.low {
+  color: #269866;
+  background: #e5f8ee;
+}
+
+/* Quick access */
+
+.quick-access-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.quick-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 17px;
+  text-decoration: none;
+  color: #7864e8;
+  background: #f8f7ff;
+  border: 1px solid #eeebff;
+  border-radius: 10px;
+  transition: 0.2s;
+}
+
+.quick-card:hover {
+  background: #eeeaff;
+  transform: translateY(-2px);
+}
+
+.quick-card div {
+  flex: 1;
+}
+
+.quick-card h4 {
+  font-size: 13px;
+  color: #20243a;
+  margin-bottom: 5px;
+}
+
+.quick-card p {
+  font-size: 11px;
+  color: #888b9b;
+}
+
+/* Responsive dashboard */
+
+@media (max-width: 900px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .quick-access-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .welcome-section {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .welcome-section h1 {
+    font-size: 22px;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .task-item {
+    gap: 10px;
+  }
+
+  .task-details h4 {
+    font-size: 12px;
+  }
+
+  .task-meta {
+    gap: 6px;
+  }
+}
